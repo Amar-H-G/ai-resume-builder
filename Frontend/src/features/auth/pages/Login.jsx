@@ -11,6 +11,7 @@ const Login = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     await handleLogin({ email, password });
+    navigate("/");
   };
   if (loading) {
     return (
