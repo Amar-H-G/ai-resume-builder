@@ -1,10 +1,11 @@
 import { useState } from "react";
-import "./App.css";
+import { RouterProvider } from "react-router";
+import { router } from "./app.routes.jsx";
 
 function App() {
   const [count, setCount] = useState(0);
 
-  return <></>;
+  return <RouterProvider router={router} />;
 }
 
 export default App;
