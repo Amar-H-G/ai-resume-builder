@@ -112,3 +112,10 @@ const interviewReportScema = new mongoose.Schema(
     timestamps: true,
   },
 );
+
+const interviewReportModel = mongoose.model(
+  "interviewReport",
+  interviewReportScema,
+);
+
+module.exports = interviewReportModel;
